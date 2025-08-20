@@ -1,0 +1,384 @@
+2025-08-19 20:35:01,947 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2025-08-19 20:35:02,040 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-19 20:35:03,074 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2025-08-19 20:35:03,165 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-19 20:35:03,916 [INFO] Connecting to 149.154.167.51:443/TcpFull...
+2025-08-19 20:35:04,007 [INFO] Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-19 20:35:04,671 [INFO] Все юзерботы подключены
+2025-08-19 20:35:04,673 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-19 20:35:04,673 [INFO] Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-08-19 20:35:04,673 [INFO] Scheduler started
+2025-08-19 20:35:04,673 [INFO] Планировщик запущен
+2025-08-19 21:05:36,668 [INFO] Start polling
+2025-08-19 21:05:39,822 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 21:06:29,974 [INFO] Start polling
+2025-08-19 21:06:30,268 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 21:08:02,437 [INFO] Update id=431127795 is not handled. Duration 60102 ms by bot id=8448034308
+2025-08-19 21:08:02,438 [ERROR] Cause exception while process update id=431127795 by bot id=8448034308
+TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1283, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py", line 1148, in create_connection
+    transport, protocol = await self._create_connection_transport(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py", line 1181, in _create_connection_transport
+    await waiter
+ConnectionAbortedError: SSL handshake is taking longer than 60.0 seconds: aborting the connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    async with session.post(
+               ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 1488, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1581, in _create_direct_connection
+    raise last_exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1550, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1291, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/monikaovanesan/Desktop/Invite_bot/bot_api/handlers/start.py", line 16, in start_handler
+    await message.answer(text)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/client/bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/client/session/base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 184, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2025-08-19 21:09:04,485 [INFO] Start polling
+2025-08-19 21:09:05,188 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 21:09:09,973 [INFO] Update id=431127796 is handled. Duration 473 ms by bot id=8448034308
+2025-08-19 21:09:16,080 [INFO] Update id=431127798 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:09:16,117 [INFO] Update id=431127797 is handled. Duration 176 ms by bot id=8448034308
+2025-08-19 21:10:26,716 [INFO] Update id=431127799 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:11:25,599 [INFO] Update id=431127801 is not handled. Duration 2 ms by bot id=8448034308
+2025-08-19 21:11:25,626 [INFO] Update id=431127800 is handled. Duration 118 ms by bot id=8448034308
+2025-08-19 21:11:29,369 [INFO] Update id=431127803 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:11:29,400 [INFO] Update id=431127802 is handled. Duration 118 ms by bot id=8448034308
+2025-08-19 21:11:52,809 [INFO] Update id=431127805 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:11:52,890 [INFO] Update id=431127804 is handled. Duration 172 ms by bot id=8448034308
+2025-08-19 21:11:58,951 [INFO] Update id=431127806 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:04,687 [INFO] Update id=431127807 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:11,031 [INFO] Update id=431127808 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:14,311 [INFO] Update id=431127809 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:18,304 [INFO] Update id=431127810 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:23,894 [INFO] Update id=431127811 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:30,194 [INFO] Update id=431127812 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:38,591 [INFO] Update id=431127813 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:47,091 [INFO] Update id=431127814 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:12:55,169 [INFO] Update id=431127815 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:13:02,100 [INFO] Update id=431127816 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:13:12,359 [INFO] Update id=431127817 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:13:25,995 [INFO] Планировщик выключен через Bot API
+2025-08-19 21:13:26,198 [INFO] Update id=431127818 is handled. Duration 203 ms by bot id=8448034308
+2025-08-19 21:45:00,703 [INFO] Start polling
+2025-08-19 21:45:01,121 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 21:46:54,187 [INFO] Update id=431127820 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:46:57,741 [INFO] Update id=431127821 is handled. Duration 385 ms by bot id=8448034308
+2025-08-19 21:47:20,260 [INFO] Update id=431127822 is handled. Duration 185 ms by bot id=8448034308
+2025-08-19 21:47:31,153 [INFO] Update id=431127824 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:47:31,213 [ERROR] Ошибка PolbinDib: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,214 [ERROR] Ошибка PolbinDib: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,214 [ERROR] Ошибка PolbinDib: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,215 [INFO] Все аккаунты достигли лимита, оставляем PolbinDib на потом
+2025-08-19 21:47:31,215 [ERROR] Ошибка Sergey_Krasnodar: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,215 [ERROR] Ошибка Sergey_Krasnodar: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,215 [ERROR] Ошибка Sergey_Krasnodar: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,215 [INFO] Все аккаунты достигли лимита, оставляем Sergey_Krasnodar на потом
+2025-08-19 21:47:31,215 [ERROR] Ошибка VanderMeide1987: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,216 [ERROR] Ошибка VanderMeide1987: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,216 [ERROR] Ошибка VanderMeide1987: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,216 [INFO] Все аккаунты достигли лимита, оставляем VanderMeide1987 на потом
+2025-08-19 21:47:31,216 [ERROR] Ошибка DenisUgryumov: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,216 [ERROR] Ошибка DenisUgryumov: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,216 [ERROR] Ошибка DenisUgryumov: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,216 [INFO] Все аккаунты достигли лимита, оставляем DenisUgryumov на потом
+2025-08-19 21:47:31,216 [ERROR] Ошибка www23rus: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,216 [ERROR] Ошибка www23rus: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,217 [ERROR] Ошибка www23rus: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,217 [INFO] Все аккаунты достигли лимита, оставляем www23rus на потом
+2025-08-19 21:47:31,217 [ERROR] Ошибка SinLeca: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,217 [ERROR] Ошибка SinLeca: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,217 [ERROR] Ошибка SinLeca: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,217 [INFO] Все аккаунты достигли лимита, оставляем SinLeca на потом
+2025-08-19 21:47:31,217 [ERROR] Ошибка gryphon_82: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,217 [ERROR] Ошибка gryphon_82: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,218 [ERROR] Ошибка gryphon_82: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,218 [INFO] Все аккаунты достигли лимита, оставляем gryphon_82 на потом
+2025-08-19 21:47:31,218 [ERROR] Ошибка annyshkaaaaaaaaaaaaaa: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,218 [ERROR] Ошибка annyshkaaaaaaaaaaaaaa: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,218 [ERROR] Ошибка annyshkaaaaaaaaaaaaaa: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,218 [INFO] Все аккаунты достигли лимита, оставляем annyshkaaaaaaaaaaaaaa на потом
+2025-08-19 21:47:31,218 [ERROR] Ошибка Ksusan2: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,218 [ERROR] Ошибка Ksusan2: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,219 [ERROR] Ошибка Ksusan2: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,219 [INFO] Все аккаунты достигли лимита, оставляем Ksusan2 на потом
+2025-08-19 21:47:31,219 [ERROR] Ошибка Werwolf19940426: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,219 [ERROR] Ошибка Werwolf19940426: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,219 [ERROR] Ошибка Werwolf19940426: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,219 [INFO] Все аккаунты достигли лимита, оставляем Werwolf19940426 на потом
+2025-08-19 21:47:31,220 [ERROR] Ошибка Tati25011991: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,220 [ERROR] Ошибка Tati25011991: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,220 [ERROR] Ошибка Tati25011991: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,220 [INFO] Все аккаунты достигли лимита, оставляем Tati25011991 на потом
+2025-08-19 21:47:31,220 [ERROR] Ошибка PolbinDib: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,221 [ERROR] Ошибка PolbinDib: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,221 [ERROR] Ошибка PolbinDib: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,221 [INFO] Все аккаунты достигли лимита, оставляем PolbinDib на потом
+2025-08-19 21:47:31,221 [ERROR] Ошибка Sergey_Krasnodar: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,221 [ERROR] Ошибка Sergey_Krasnodar: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,221 [ERROR] Ошибка Sergey_Krasnodar: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,221 [INFO] Все аккаунты достигли лимита, оставляем Sergey_Krasnodar на потом
+2025-08-19 21:47:31,221 [ERROR] Ошибка VanderMeide1987: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,221 [ERROR] Ошибка VanderMeide1987: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [ERROR] Ошибка VanderMeide1987: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [INFO] Все аккаунты достигли лимита, оставляем VanderMeide1987 на потом
+2025-08-19 21:47:31,222 [ERROR] Ошибка DenisUgryumov: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [ERROR] Ошибка DenisUgryumov: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [ERROR] Ошибка DenisUgryumov: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [INFO] Все аккаунты достигли лимита, оставляем DenisUgryumov на потом
+2025-08-19 21:47:31,222 [ERROR] Ошибка www23rus: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [ERROR] Ошибка www23rus: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [ERROR] Ошибка www23rus: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,222 [INFO] Все аккаунты достигли лимита, оставляем www23rus на потом
+2025-08-19 21:47:31,223 [ERROR] Ошибка SinLeca: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,223 [ERROR] Ошибка SinLeca: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,223 [ERROR] Ошибка SinLeca: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,223 [INFO] Все аккаунты достигли лимита, оставляем SinLeca на потом
+2025-08-19 21:47:31,223 [ERROR] Ошибка gryphon_82: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,223 [ERROR] Ошибка gryphon_82: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,223 [ERROR] Ошибка gryphon_82: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,223 [INFO] Все аккаунты достигли лимита, оставляем gryphon_82 на потом
+2025-08-19 21:47:31,223 [ERROR] Ошибка annyshkaaaaaaaaaaaaaa: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,223 [ERROR] Ошибка annyshkaaaaaaaaaaaaaa: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [ERROR] Ошибка annyshkaaaaaaaaaaaaaa: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [INFO] Все аккаунты достигли лимита, оставляем annyshkaaaaaaaaaaaaaa на потом
+2025-08-19 21:47:31,224 [ERROR] Ошибка Ksusan2: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [ERROR] Ошибка Ksusan2: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [ERROR] Ошибка Ksusan2: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [INFO] Все аккаунты достигли лимита, оставляем Ksusan2 на потом
+2025-08-19 21:47:31,224 [ERROR] Ошибка Werwolf19940426: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [ERROR] Ошибка Werwolf19940426: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [ERROR] Ошибка Werwolf19940426: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,224 [INFO] Все аккаунты достигли лимита, оставляем Werwolf19940426 на потом
+2025-08-19 21:47:31,225 [ERROR] Ошибка Tati25011991: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,225 [ERROR] Ошибка Tati25011991: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,225 [ERROR] Ошибка Tati25011991: Cannot find any entity corresponding to "https://t.me/твой_групп_ссылка"
+2025-08-19 21:47:31,225 [INFO] Все аккаунты достигли лимита, оставляем Tati25011991 на потом
+2025-08-19 21:47:31,394 [INFO] Update id=431127823 is handled. Duration 347 ms by bot id=8448034308
+2025-08-19 21:47:39,949 [INFO] Update id=431127825 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:47:45,083 [INFO] Update id=431127826 is handled. Duration 130 ms by bot id=8448034308
+2025-08-19 21:47:46,405 [INFO] Update id=431127827 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:47:49,200 [INFO] Update id=431127828 is handled. Duration 133 ms by bot id=8448034308
+2025-08-19 21:47:54,335 [INFO] Update id=431127819 is handled. Duration 60253 ms by bot id=8448034308
+2025-08-19 21:47:55,001 [INFO] Update id=431127829 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:05,035 [INFO] Update id=431127830 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:10,981 [INFO] Update id=431127831 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:17,664 [INFO] Update id=431127832 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:26,548 [INFO] Update id=431127833 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:33,508 [INFO] Update id=431127834 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:40,272 [INFO] Update id=431127835 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:46,689 [INFO] Update id=431127836 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 21:48:55,221 [INFO] Update id=431127837 is not handled. Duration 1 ms by bot id=8448034308
+2025-08-19 21:50:04,881 [INFO] Start polling
+2025-08-19 21:50:05,174 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 21:50:14,457 [INFO] Update id=431127838 is handled. Duration 398 ms by bot id=8448034308
+2025-08-19 21:50:19,663 [INFO] Update id=431127839 is handled. Duration 143 ms by bot id=8448034308
+2025-08-19 22:00:21,477 [INFO] Start polling
+2025-08-19 22:00:21,850 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 22:00:51,847 [INFO] Start polling
+2025-08-19 22:00:52,173 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 22:00:52,577 [INFO] Update id=431127841 is handled. Duration 303 ms by bot id=8448034308
+2025-08-19 22:00:56,072 [INFO] Update id=431127842 is handled. Duration 169 ms by bot id=8448034308
+2025-08-19 22:01:14,131 [INFO] Update id=431127843 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:02:43,447 [INFO] Update id=431127844 is handled. Duration 125 ms by bot id=8448034308
+2025-08-19 22:03:04,646 [INFO] Update id=431127845 is handled. Duration 125 ms by bot id=8448034308
+2025-08-19 22:03:10,504 [INFO] Update id=431127846 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:03:26,251 [INFO] Update id=431127847 is handled. Duration 125 ms by bot id=8448034308
+2025-08-19 22:03:26,312 [INFO] Update id=431127848 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:03:36,060 [INFO] Update id=431127849 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:03:44,866 [INFO] Update id=431127850 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:03:48,862 [INFO] Update id=431127852 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:03:49,019 [INFO] Update id=431127851 is handled. Duration 260 ms by bot id=8448034308
+2025-08-19 22:03:52,136 [INFO] Update id=431127853 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:03:55,107 [INFO] Update id=431127854 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:03:59,919 [INFO] Update id=431127855 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:00,328 [INFO] Update id=431127856 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:06,267 [INFO] Update id=431127857 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:07,031 [INFO] Планировщик выключен через Bot API
+2025-08-19 22:04:07,172 [INFO] Update id=431127858 is handled. Duration 141 ms by bot id=8448034308
+2025-08-19 22:04:07,906 [INFO] Update id=431127859 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:15,484 [INFO] Update id=431127860 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:17,032 [INFO] Update id=431127861 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:22,726 [INFO] Update id=431127862 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:25,111 [INFO] Update id=431127863 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:27,902 [INFO] Update id=431127864 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:33,959 [INFO] Update id=431127865 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:36,374 [INFO] Update id=431127866 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:42,824 [INFO] Update id=431127867 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:43,011 [INFO] Update id=431127868 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:48,349 [INFO] Update id=431127869 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:49,276 [INFO] Update id=431127870 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:04:53,589 [INFO] Update id=431127871 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:05:01,840 [INFO] Update id=431127872 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:05:10,425 [INFO] Update id=431127873 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:05:16,923 [INFO] Update id=431127874 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:25:23,352 [INFO] Start polling
+2025-08-19 22:25:23,741 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 22:25:42,706 [INFO] Start polling
+2025-08-19 22:25:43,031 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 22:25:45,755 [INFO] Update id=431127876 is handled. Duration 373 ms by bot id=8448034308
+2025-08-19 22:25:49,076 [INFO] Update id=431127877 is handled. Duration 323 ms by bot id=8448034308
+2025-08-19 22:26:04,375 [INFO] Update id=431127878 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:26:23,242 [INFO] Update id=431127880 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:26:23,412 [INFO] Update id=431127879 is handled. Duration 252 ms by bot id=8448034308
+2025-08-19 22:26:31,105 [INFO] Update id=431127881 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:26:33,828 [INFO] Update id=431127882 is handled. Duration 125 ms by bot id=8448034308
+2025-08-19 22:26:37,744 [INFO] Update id=431127883 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:26:44,473 [INFO] Update id=431127884 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:26:44,565 [INFO] Update id=431127885 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:26:51,238 [INFO] Update id=431127886 is handled. Duration 123 ms by bot id=8448034308
+2025-08-19 22:26:52,241 [INFO] Update id=431127887 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:01,150 [INFO] Update id=431127888 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:09,002 [INFO] Update id=431127889 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:18,768 [INFO] Update id=431127890 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:26,240 [INFO] Update id=431127891 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:34,533 [INFO] Update id=431127892 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:42,850 [INFO] Update id=431127893 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:51,021 [INFO] Update id=431127894 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:27:57,063 [INFO] Update id=431127895 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:35:47,931 [INFO] Start polling
+2025-08-19 22:35:48,259 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 22:36:05,378 [INFO] Update id=431127896 is handled. Duration 274 ms by bot id=8448034308
+2025-08-19 22:36:07,495 [INFO] Update id=431127897 is handled. Duration 139 ms by bot id=8448034308
+2025-08-19 22:36:19,418 [INFO] Update id=431127898 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:36:24,060 [INFO] Update id=431127899 is handled. Duration 117 ms by bot id=8448034308
+2025-08-19 22:36:34,331 [INFO] Update id=431127901 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:36:34,345 [INFO] Update id=431127900 is handled. Duration 263 ms by bot id=8448034308
+2025-08-19 22:36:41,454 [INFO] Update id=431127902 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:36:51,048 [INFO] Update id=431127903 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:36:59,780 [INFO] Update id=431127904 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:05,544 [INFO] Update id=431127905 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:11,760 [INFO] Update id=431127906 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:20,469 [INFO] Update id=431127907 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:26,000 [INFO] Update id=431127908 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:32,347 [INFO] Update id=431127909 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:41,937 [INFO] Update id=431127910 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:47,913 [INFO] Update id=431127911 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:37:56,513 [INFO] Update id=431127912 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:38:05,720 [INFO] Update id=431127913 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:54:40,524 [INFO] Start polling
+2025-08-19 22:54:40,905 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 22:54:51,961 [INFO] Start polling
+2025-08-19 22:54:52,266 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 22:54:58,702 [INFO] Update id=431127914 is handled. Duration 333 ms by bot id=8448034308
+2025-08-19 22:55:00,335 [INFO] Update id=431127915 is handled. Duration 123 ms by bot id=8448034308
+2025-08-19 22:55:08,174 [INFO] Update id=431127916 is handled. Duration 109 ms by bot id=8448034308
+2025-08-19 22:55:12,051 [INFO] Update id=431127917 is handled. Duration 109 ms by bot id=8448034308
+2025-08-19 22:55:25,083 [INFO] Update id=431127919 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:55:25,323 [INFO] Update id=431127918 is handled. Duration 442 ms by bot id=8448034308
+2025-08-19 22:55:31,603 [INFO] Update id=431127920 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:55:38,874 [INFO] Update id=431127921 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:55:47,565 [INFO] Update id=431127922 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:55:57,417 [INFO] Update id=431127923 is not handled. Duration 1 ms by bot id=8448034308
+2025-08-19 22:56:07,628 [INFO] Update id=431127924 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:56:16,352 [INFO] Update id=431127925 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:56:23,625 [INFO] Update id=431127926 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:56:32,122 [INFO] Update id=431127927 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:56:39,597 [INFO] Update id=431127928 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:56:48,757 [INFO] Update id=431127929 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:56:54,624 [INFO] Update id=431127930 is not handled. Duration 4 ms by bot id=8448034308
+2025-08-19 22:57:03,571 [INFO] Update id=431127931 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 22:59:54,913 [INFO] Start polling
+2025-08-19 22:59:55,318 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 23:00:23,485 [INFO] Start polling
+2025-08-19 23:00:23,787 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 23:00:25,798 [INFO] Update id=431127933 is handled. Duration 317 ms by bot id=8448034308
+2025-08-19 23:00:27,280 [INFO] Update id=431127934 is handled. Duration 140 ms by bot id=8448034308
+2025-08-19 23:00:36,274 [INFO] Update id=431127935 is handled. Duration 130 ms by bot id=8448034308
+2025-08-19 23:00:40,807 [INFO] Update id=431127936 is handled. Duration 157 ms by bot id=8448034308
+2025-08-19 23:04:05,136 [INFO] Start polling
+2025-08-19 23:04:05,443 [INFO] Run polling for bot @invite_2025_bot id=8448034308 - 'InviteBot'
+2025-08-19 23:04:10,564 [INFO] Update id=431127937 is handled. Duration 289 ms by bot id=8448034308
+2025-08-19 23:04:12,830 [INFO] Update id=431127938 is handled. Duration 137 ms by bot id=8448034308
+2025-08-19 23:04:19,985 [INFO] Update id=431127939 is handled. Duration 195 ms by bot id=8448034308
+2025-08-19 23:04:21,946 [INFO] Update id=431127940 is handled. Duration 212 ms by bot id=8448034308
+2025-08-19 23:06:32,393 [INFO] Update id=431127942 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:06:32,560 [INFO] Update id=431127941 is handled. Duration 260 ms by bot id=8448034308
+2025-08-19 23:06:39,036 [INFO] Update id=431127944 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:06:39,063 [INFO] Update id=431127943 is handled. Duration 111 ms by bot id=8448034308
+2025-08-19 23:06:48,784 [INFO] Update id=431127945 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:06:55,132 [INFO] Update id=431127946 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:07:04,963 [INFO] Update id=431127947 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:07:10,492 [INFO] Update id=431127948 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:07:19,504 [INFO] Update id=431127949 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:07:25,546 [INFO] Update id=431127950 is not handled. Duration 0 ms by bot id=8448034308
+2025-08-19 23:07:34,455 [INFO] Update id=431127951 is not handled. Duration 0 ms by bot id=8448034308
